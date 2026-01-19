@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VerificaTeoria19_01_2026", "VerificaTeoria19_01_2026\VerificaTeoria19_01_2026.csproj", "{F991DFC9-5EB5-4056-A7E3-0E5C713099D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyLibrary", "MyLibrary\MyLibrary.csproj", "{51233EBA-034D-4411-B760-37D13A575CC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F991DFC9-5EB5-4056-A7E3-0E5C713099D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F991DFC9-5EB5-4056-A7E3-0E5C713099D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F991DFC9-5EB5-4056-A7E3-0E5C713099D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F991DFC9-5EB5-4056-A7E3-0E5C713099D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51233EBA-034D-4411-B760-37D13A575CC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51233EBA-034D-4411-B760-37D13A575CC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51233EBA-034D-4411-B760-37D13A575CC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51233EBA-034D-4411-B760-37D13A575CC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21EA8D91-E9E5-462E-8D1B-40CF0D140BE0}
+	EndGlobalSection
+EndGlobal
